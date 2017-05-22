@@ -4,7 +4,7 @@ Three steps are required for utilizing REST API resources:
 * send request
 
 
-Please use Json File like here: > ### LogSystem_NewMessage.json
+Please use Json File like here: > `LogSystem_NewMessage.json`
 where 
 * LogSystem - service
 * NewMessage - method
