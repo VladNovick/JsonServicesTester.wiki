@@ -1,4 +1,4 @@
-# Testing REST Resources
+# Testing RESTful APIs.
 
 The application allows you to create a json request that can sequence calls to any kind of web-service and assert that the responses are as expected.
 
