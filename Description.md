@@ -2,7 +2,7 @@ The application allows you to create a json request that can sequence calls to a
 
 Three steps are required for utilizing REST API resources:
 * create json file
-* wrtite json request
+* wrtite json request 
 * send request
 
 
